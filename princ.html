@@ -7,8 +7,54 @@
 </head>
 <body>
     <h1> Formulário para adoção </h1>
-    <form>
-
+    <form id="AdocaoFilhote">
+<br>
+ <label for="resp">Nome completo:</label>
+    <input type="text" id="resp" placeholder="Digite seu nome:">
+ <br>
+     <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Por favor, digite seu E-mail:">
+ <br>
+    <label for="tel">Telefone:</label>
+    <input type="tel" id="tel" placeholder="Por favor, digite seu número de Telefone:">
+ <br>
+     <label for="Idade">Idade:</label>
+    <input type="idade" id="idade" placeholder="Por favor, digite sua idade:">
+ <br>
+ <label for="cid">cidade:</label>
+    <input type="cid" id="cid" placeholder="Por favor, digite sua cidade:">
+ <br>
+    <label for="casa">Selecione o tipo de sua moradia:</label>
+    <select name="moradia" id="casa">
+           <option value="casa1">Casa</option>
+              <option value="apart">Apartamento</option>
+                 <option value="sit">Sitio</option>
+                    <option value="kit">kitnet</option>
+    </select>
+<br>
+   <label for="hr">quanta horas o animal ficará sozinho em casa?</label>
+    <select name="hora" id="hr">
+           <option value="hora1">Nenhuma</option>
+              <option value="hora2">4 horas ou menos</option>
+                 <option value="hora3">8 horas</option>
+                    <option value="hora4">10 horas ou mais</option>
+                    </select>
+<br>
+    <label for="quint">Sua casa possui quintal?</label>
+    <input type="radio" name="quint" value="sim">Sim
+     <input type="radio" name="quint" value="não">Não
+<br>
+    <label for="pet">já teve pets?</label>
+    <input type="radio" name="pet" value="sim">Sim
+     <input type="radio" name="pet" value="não">Não
+<br>
+<label for="mtv">Motivo da adoção:</label>
+    <input type="text" id="mtv" placeholder="Motivo da adoção:">
+ <br>
+ <label for="termo_resp">Termo de responsabilidade</label>
+    <input type="checkbox" id="termo_resp" name="newsletter" value="yes">
+<br>
+<button type="submit">Enviar</button>
     </form>
     
 </body>
