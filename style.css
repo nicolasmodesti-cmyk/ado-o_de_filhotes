@@ -32,11 +32,11 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    margin-left: 750px;
+    margin-left: 700px;
+    margin-right: 650px;
     padding: 25px;
     color: rgb(0, 0, 0);
     background-color: rgb(255,127,80);
-    margin-right: 700px;
-    border-radius: 25px;
+    border-radius: 50px;
     border: 20px solid rgb(252, 38, 3);
 }
