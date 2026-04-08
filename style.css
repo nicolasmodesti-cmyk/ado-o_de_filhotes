@@ -1,5 +1,6 @@
 body {
     background-image: url(assets/pape_de_parede.avif);
+    background-size: cover;
    margin: 0;
    background-color: black;
 }
@@ -23,6 +24,7 @@ body {
 }
 
 #AdocaoFilhote {
+    margin-top: 50px;
     justify-content: center;
     align-items: center;
     text-align: center;
