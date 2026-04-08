@@ -1,0 +1,35 @@
+body {
+    background-image: url(assets/pape_de_parede.avif);
+   margin: 0;
+   background-color: black;
+}
+
+.titulo {
+     justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-left: 200px;
+    padding: 25px;
+    color: white;
+     background-color: black;
+    margin-right: 200px;
+    border-radius: 25px;
+}
+
+.head{
+      justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#AdocaoFilhote {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-left: 700px;
+    padding: 25px;
+    color: aliceblue;
+    background-color: black;
+    margin-right: 700px;
+    border-radius: 25px;
+}
