@@ -6,13 +6,15 @@ body {
 }
 
 .titulo {
+    font-family: Comic Sans MS, Comic Sans, cursive;
      justify-content: center;
     align-items: center;
     text-align: center;
-    margin-left: 200px;
+    margin-left: 250px;
     padding: 25px;
-    color: white;
-     background-color: black;
+    color: rgb(0, 0, 0);
+     background-color: rgb(255,127,80);;
+     border: 20px solid rgb(252, 38, 3);
     margin-right: 200px;
     border-radius: 25px;
 }
@@ -24,14 +26,17 @@ body {
 }
 
 #AdocaoFilhote {
+    font-size: 25px;
+    font-family: Comic Sans MS, Comic Sans, cursive;
     margin-top: 50px;
     justify-content: center;
     align-items: center;
     text-align: center;
-    margin-left: 700px;
+    margin-left: 750px;
     padding: 25px;
-    color: aliceblue;
-    background-color: black;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255,127,80);
     margin-right: 700px;
     border-radius: 25px;
+    border: 20px solid rgb(252, 38, 3);
 }
