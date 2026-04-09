@@ -1,8 +1,9 @@
-body {
-    background-image: url(assets/pape_de_parede.avif);
+ body {
+    background-image: url("pape_de_parede.avif");
     background-size: cover;
-   margin: 0;
-   
+    margin: 0;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .titulo {
@@ -18,6 +19,7 @@ body {
      border: 20px solid #F23005;
     margin-right: 250px;
     border-radius: 25px;
+   
 }
 
 .head{
